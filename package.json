@@ -1,0 +1,12 @@
+{
+  "name": "claude-vn-patch",
+  "version": "1.0.0",
+  "description": "Fix Vietnamese IME input (Unikey/OpenKey) in Claude Code CLI on macOS",
+  "type": "module",
+  "bin": {
+    "claude-vn-patch": "./index.ts"
+  },
+  "scripts": {
+    "start": "bun run index.ts"
+  }
+}
